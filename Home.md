@@ -1,1 +1,1 @@
-wiki
+welcome to wiki. here you can find stuff!!!
